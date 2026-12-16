@@ -1,0 +1,42 @@
+{
+  "name": "big-walking",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "workspaces": [
+    "packages/shared",
+    "packages/server",
+    "packages/client"
+  ],
+  "scripts": {
+    "dev": "concurrently -n server,client -c blue,green \"npm run dev -w @bigwalk/server\" \"npm run dev -w @bigwalk/client\"",
+    "dev:client": "npm run dev -w @bigwalk/client",
+    "dev:server": "npm run dev -w @bigwalk/server",
+    "build": "npm run build -w @bigwalk/shared && npm run build -w @bigwalk/server && npm run build -w @bigwalk/client",
+    "build:explore": "npm run build -w @bigwalk/shared && VITE_PUBLIC_EXPLORE=1 npm run build -w @bigwalk/client -- --outDir dist-explore",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "vitest run",
+    "test:movement": "vitest run packages/shared/test/movement.test.ts",
+    "test:puzzles": "vitest run packages/shared/test/puzzles",
+    "test:beta:room": "node --import tsx scripts/beta-room.mjs",
+    "test:saves:room": "node --import tsx scripts/save-room.ts",
+    "test:checkpoints:room": "node --import tsx scripts/checkpoint-room.ts",
+    "docs:checkpoints": "node --import tsx scripts/generate-cheat-sheet.ts",
+    "playtest:https": "node scripts/lan-https.mjs",
+    "release:private": "node scripts/private-release.mjs",
+    "verify:release": "npm run typecheck && npm run build && npm test && npm run test:saves:room && npm run test:checkpoints:room",
+    "bots": "npm run bots -w @bigwalk/server",
+    "build:cloudflare": "tsc -p cloudflare/tsconfig.json && npm run build -w @bigwalk/client -- --mode cloudflare --outDir dist-cloudflare",
+    "deploy": "wrangler deploy",
+    "dev:cloudflare": "wrangler dev",
+    "test:cloudflare": "node --import tsx cloudflare/smoke.mjs"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "5.20261214.1",
+    "concurrently": "^10.0.6",
+    "typescript": "^7.0.2",
+    "vitest": "^5.0.5",
+    "wrangler": "4.173.1",
+    "ws": "8.23.1"
+  }
+}

@@ -1,0 +1,2 @@
+# Generate a unique random password (at least 16 characters) for this group.
+CREW_PASSWORD=

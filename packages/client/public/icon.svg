@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2b74d6" />
+      <stop offset="78%" stop-color="#69b3f2" />
+      <stop offset="100%" stop-color="#87c5f8" />
+    </linearGradient>
+    <clipPath id="frame">
+      <rect width="64" height="64" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="64" height="64" fill="url(#sky)" />
+    <path d="M-2 57 Q32 48.5 66 57 L66 66 L-2 66 Z" fill="#89ad45" />
+    <ellipse cx="45" cy="61" rx="19" ry="5.5" fill="#d8b96a" opacity="0.65" />
+    <path d="M25 31 Q17 33 16 39" fill="none" stroke="#23324a" stroke-width="2.4" stroke-linecap="round" />
+    <circle cx="16" cy="40" r="2.3" fill="#23324a" />
+    <path d="M37 31 Q47 30 48 22" fill="none" stroke="#23324a" stroke-width="2.4" stroke-linecap="round" />
+    <circle cx="48" cy="21" r="2.3" fill="#23324a" />
+    <path d="M27.5 48 Q26 53 23 55" fill="none" stroke="#23324a" stroke-width="2.5" stroke-linecap="round" />
+    <ellipse cx="22.3" cy="54.8" rx="2.7" ry="1.8" transform="rotate(24 22.3 54.8)" fill="#23324a" />
+    <path d="M36 48 Q39 52 42 54" fill="none" stroke="#23324a" stroke-width="2.5" stroke-linecap="round" />
+    <ellipse cx="43.2" cy="53.3" rx="2.7" ry="1.8" transform="rotate(-24 43.2 53.3)" fill="#23324a" />
+    <circle cx="32" cy="42" r="8.8" fill="#3466be" />
+    <circle cx="32" cy="30.5" r="6.6" fill="#f2c318" />
+    <circle cx="32" cy="18.5" r="8.2" fill="#e0312d" />
+    <circle cx="33" cy="17.2" r="4.1" fill="#ffffff" />
+    <circle cx="33.5" cy="17.5" r="1.8" fill="#111111" />
+    <circle cx="34.2" cy="16.7" r="0.55" fill="#ffffff" />
+    <rect x="34.8" y="18.1" width="6.2" height="3.2" rx="1.6" fill="#e53935" />
+  </g>
+</svg>

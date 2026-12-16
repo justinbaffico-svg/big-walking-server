@@ -1,0 +1,16 @@
+node_modules
+**/node_modules
+**/dist
+.git
+.env
+references
+*.log
+.DS_Store
+
+# Private server-side crew saves.
+data
+.cache
+.dev.vars*
+.env.*
+.wrangler
+**/dist-*

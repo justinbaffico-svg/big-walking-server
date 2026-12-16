@@ -1,0 +1,838 @@
+{
+  "01-blue-pegboard": {
+    "puzzle": {
+      "solved": true,
+      "solvedAt": 12.000000000000036,
+      "rewardItemId": "cp:01-blue-pegboard:i10"
+    },
+    "items": [
+      {
+        "id": "cp:01-blue-pegboard:i10",
+        "kind": "gourd",
+        "color": "#2ea836",
+        "x": -52.38672680002376,
+        "y": 12.956945051564444,
+        "z": 121.28477329602545,
+        "yaw": -2.687581200976594,
+        "owner": "01-blue-pegboard",
+        "rewardOf": "01-blue-pegboard",
+        "socket": null,
+        "carriedBy": null,
+        "stowed": null,
+        "vx": 0,
+        "vy": 0,
+        "vz": 0,
+        "thrownBy": null,
+        "thrownAt": -10,
+        "resting": true
+      }
+    ]
+  },
+  "02-green-stilted-switches": {
+    "puzzle": {
+      "solved": true,
+      "solvedAt": 11.100000000000023,
+      "rewardItemId": "cp:02-green-stilted-switches:i1"
+    },
+    "items": [
+      {
+        "id": "cp:02-green-stilted-switches:i1",
+        "kind": "gourd",
+        "color": "#2ea836",
+        "x": 58.70996729295813,
+        "y": 14.157566364227174,
+        "z": 107.72049433013927,
+        "yaw": -1.0057002406007949,
+        "owner": "02-green-stilted-switches",
+        "rewardOf": "02-green-stilted-switches",
+        "socket": null,
+        "carriedBy": null,
+        "stowed": null,
+        "vx": 0,
+        "vy": 0,
+        "vz": 0,
+        "thrownBy": null,
+        "thrownAt": -10,
+        "resting": true
+      }
+    ]
+  },
+  "03-yellow-crane-stack": {
+    "puzzle": {
+      "solved": true,
+      "solvedAt": 2.1000000000000005,
+      "rewardItemId": "cp:03-yellow-crane-stack:i1"
+    },
+    "items": [
+      {
+        "id": "cp:03-yellow-crane-stack:i1",
+        "kind": "gourd",
+        "color": "#2ea836",
+        "x": -43.486172736855075,
+        "y": 10.97715661032165,
+        "z": 179.8653651517078,
+        "yaw": -0.5220656201033317,
+        "owner": "03-yellow-crane-stack",
+        "rewardOf": "03-yellow-crane-stack",
+        "socket": null,
+        "carriedBy": null,
+        "stowed": null,
+        "vx": 0,
+        "vy": 0,
+        "vz": 0,
+        "thrownBy": null,
+        "thrownAt": -10,
+        "resting": true
+      }
+    ]
+  },
+  "04-cave-telescope-box": {
+    "puzzle": {
+      "solved": true,
+      "solvedAt": 11.950000000000035,
+      "rewardItemId": "cp:04-cave-telescope-box:i1"
+    },
+    "items": [
+      {
+        "id": "cp:04-cave-telescope-box:i1",
+        "kind": "gourd",
+        "color": "#2ea836",
+        "x": 50.183081611932,
+        "y": 1.6600000000000001,
+        "z": 230.66064824403998,
+        "yaw": -2.9712096926910876,
+        "owner": "04-cave-telescope-box",
+        "rewardOf": "04-cave-telescope-box",
+        "socket": null,
+        "carriedBy": null,
+        "stowed": null,
+        "vx": 0,
+        "vy": 0,
+        "vz": 0,
+        "thrownBy": null,
+        "thrownAt": -10,
+        "resting": true
+      }
+    ]
+  },
+  "05-gourd-hoop-dunk": {
+    "puzzle": {
+      "solved": true,
+      "solvedAt": 24.050000000000207,
+      "rewardItemId": "cp:05-gourd-hoop-dunk:i7"
+    },
+    "items": [
+      {
+        "id": "cp:05-gourd-hoop-dunk:i7",
+        "kind": "gourd",
+        "color": "#d92b2b",
+        "x": -37.75545152052167,
+        "y": 14.114020899299357,
+        "z": -9.862858635803294,
+        "yaw": 1.1346607659929635,
+        "owner": "05-gourd-hoop-dunk",
+        "rewardOf": "05-gourd-hoop-dunk",
+        "socket": null,
+        "carriedBy": null,
+        "stowed": null,
+        "vx": 0,
+        "vy": 0,
+        "vz": 0,
+        "thrownBy": null,
+        "thrownAt": -10,
+        "resting": true
+      }
+    ]
+  },
+  "06-checkerboard-button-room": {
+    "puzzle": {
+      "solved": true,
+      "solvedAt": 22.15000000000018,
+      "rewardItemId": "cp:06-checkerboard-button-room:i1"
+    },
+    "items": [
+      {
+        "id": "cp:06-checkerboard-button-room:i1",
+        "kind": "gourd",
+        "color": "#d92b2b",
+        "x": 63.49640494634469,
+        "y": 17.11863537523505,
+        "z": -26.65786647166816,
+        "yaw": -0.4051797230675363,
+        "owner": "06-checkerboard-button-room",
+        "rewardOf": "06-checkerboard-button-room",
+        "socket": null,
+        "carriedBy": null,
+        "stowed": null,
+        "vx": 0,
+        "vy": 0,
+        "vz": 0,
+        "thrownBy": null,
+        "thrownAt": -10,
+        "resting": true
+      }
+    ]
+  },
+  "06-green-glass-triangles": {
+    "puzzle": {
+      "solved": true,
+      "solvedAt": 52.54999999999915,
+      "rewardItemId": "cp:06-green-glass-triangles:i1"
+    },
+    "items": [
+      {
+        "id": "cp:06-green-glass-triangles:i1",
+        "kind": "gourd",
+        "color": "#d92b2b",
+        "x": 85.82575321169949,
+        "y": 16.880662995490113,
+        "z": -42.99869731603342,
+        "yaw": -1.5633203801201294,
+        "owner": "06-green-glass-triangles",
+        "rewardOf": "06-green-glass-triangles",
+        "socket": null,
+        "carriedBy": null,
+        "stowed": null,
+        "vx": 0,
+        "vy": 0,
+        "vz": 0,
+        "thrownBy": null,
+        "thrownAt": -10,
+        "resting": true
+      }
+    ]
+  },
+  "07-yellow-maze-handoff": {
+    "puzzle": {
+      "solved": true,
+      "solvedAt": 26.050000000000235,
+      "rewardItemId": "cp:07-yellow-maze-handoff:i2"
+    },
+    "items": [
+      {
+        "id": "cp:07-yellow-maze-handoff:i2",
+        "kind": "gourd",
+        "color": "#d92b2b",
+        "x": 116.71036418216694,
+        "y": 13.269188301727342,
+        "z": -74.14893615172362,
+        "yaw": -2.9568975690997132,
+        "owner": "07-yellow-maze-handoff",
+        "rewardOf": "07-yellow-maze-handoff",
+        "socket": null,
+        "carriedBy": null,
+        "stowed": null,
+        "vx": 0,
+        "vy": 0,
+        "vz": 0,
+        "thrownBy": null,
+        "thrownAt": -10,
+        "resting": true
+      }
+    ]
+  },
+  "08-train-cannon-catch": {
+    "puzzle": {
+      "solved": true,
+      "solvedAt": 121.79999999999522,
+      "rewardItemId": "cp:08-train-cannon-catch:i2"
+    },
+    "items": [
+      {
+        "id": "cp:08-train-cannon-catch:i2",
+        "kind": "gourd",
+        "color": "#d92b2b",
+        "x": -108.33146821024513,
+        "y": 16.960420674557266,
+        "z": -62.711765016324144,
+        "yaw": -2.0621653703700313,
+        "owner": "08-train-cannon-catch",
+        "rewardOf": "08-train-cannon-catch",
+        "socket": null,
+        "carriedBy": null,
+        "stowed": null,
+        "vx": 0,
+        "vy": 0,
+        "vz": 0,
+        "thrownBy": null,
+        "thrownAt": -10,
+        "resting": true
+      }
+    ]
+  },
+  "09-mountain-pose-telescopes": {
+    "puzzle": {
+      "solved": true,
+      "solvedAt": 53.4999999999991,
+      "rewardItemId": "cp:09-mountain-pose-telescopes:i6"
+    },
+    "items": [
+      {
+        "id": "cp:09-mountain-pose-telescopes:i6",
+        "kind": "gourd",
+        "color": "#d92b2b",
+        "x": -29.061547472347304,
+        "y": 21.7597734264391,
+        "z": -137.61505197973054,
+        "yaw": 2.5695815295126567,
+        "owner": "09-mountain-pose-telescopes",
+        "rewardOf": "09-mountain-pose-telescopes",
+        "socket": null,
+        "carriedBy": null,
+        "stowed": null,
+        "vx": 0,
+        "vy": 0,
+        "vz": 0,
+        "thrownBy": null,
+        "thrownAt": -10,
+        "resting": true
+      }
+    ]
+  },
+  "10-orange-barn": {
+    "puzzle": {
+      "solved": true,
+      "solvedAt": 45.89999999999953,
+      "rewardItemId": "cp:10-orange-barn:i10"
+    },
+    "items": [
+      {
+        "id": "cp:10-orange-barn:i10",
+        "kind": "gourd",
+        "color": "#d92b2b",
+        "x": 164.10503370062705,
+        "y": 12.287491859314478,
+        "z": -65.13881403717251,
+        "yaw": 2.265685366463515,
+        "owner": "10-orange-barn",
+        "rewardOf": "10-orange-barn",
+        "socket": null,
+        "carriedBy": null,
+        "stowed": null,
+        "vx": 0,
+        "vy": 0,
+        "vz": 0,
+        "thrownBy": null,
+        "thrownAt": -10,
+        "resting": true
+      }
+    ]
+  },
+  "11-blue-signal": {
+    "puzzle": {
+      "solved": true,
+      "solvedAt": 19.100000000000136,
+      "rewardItemId": "cp:11-blue-signal:i1"
+    },
+    "items": [
+      {
+        "id": "cp:11-blue-signal:i1",
+        "kind": "gourd",
+        "color": "#d92b2b",
+        "x": 143.32699291523855,
+        "y": 14.843737080129891,
+        "z": -118.74440911680092,
+        "yaw": 2.6599040447556037,
+        "owner": "11-blue-signal",
+        "rewardOf": "11-blue-signal",
+        "socket": null,
+        "carriedBy": null,
+        "stowed": null,
+        "vx": 0,
+        "vy": 0,
+        "vz": 0,
+        "thrownBy": null,
+        "thrownAt": -10,
+        "resting": true
+      }
+    ]
+  },
+  "12-seaside-elevator": {
+    "puzzle": {
+      "solved": true,
+      "solvedAt": 24.850000000000218,
+      "rewardItemId": "cp:12-seaside-elevator:i11"
+    },
+    "items": [
+      {
+        "id": "cp:12-seaside-elevator:i11",
+        "kind": "gourd",
+        "color": "#d92b2b",
+        "x": -73.70508929274638,
+        "y": 3.7483570742212082,
+        "z": 78.40926482042211,
+        "yaw": 1.5232984124971465,
+        "owner": "12-seaside-elevator",
+        "rewardOf": "12-seaside-elevator",
+        "socket": null,
+        "carriedBy": null,
+        "stowed": null,
+        "vx": 0,
+        "vy": 0,
+        "vz": 0,
+        "thrownBy": null,
+        "thrownAt": -10,
+        "resting": true
+      }
+    ]
+  },
+  "13-playground-kettles": {
+    "puzzle": {
+      "solved": true,
+      "solvedAt": 13.450000000000056,
+      "rewardItemId": "cp:13-playground-kettles:i5"
+    },
+    "items": [
+      {
+        "id": "cp:13-playground-kettles:i5",
+        "kind": "gourd",
+        "color": "#d92b2b",
+        "x": 89.04374700060004,
+        "y": 13.20693396382704,
+        "z": -203.5890503707705,
+        "yaw": -2.6364650190358545,
+        "owner": "13-playground-kettles",
+        "rewardOf": "13-playground-kettles",
+        "socket": null,
+        "carriedBy": null,
+        "stowed": null,
+        "vx": 0,
+        "vy": 0,
+        "vz": 0,
+        "thrownBy": null,
+        "thrownAt": -10,
+        "resting": true
+      }
+    ]
+  },
+  "14-two-cliff-relay": {
+    "puzzle": {
+      "solved": true,
+      "solvedAt": 23.900000000000205,
+      "rewardItemId": "cp:14-two-cliff-relay:i1"
+    },
+    "items": [
+      {
+        "id": "cp:14-two-cliff-relay:i1",
+        "kind": "gourd",
+        "color": "#d92b2b",
+        "x": -94.80031377663357,
+        "y": 13.267505458196814,
+        "z": -204.91222732243838,
+        "yaw": 1.156664015334653,
+        "owner": "14-two-cliff-relay",
+        "rewardOf": "14-two-cliff-relay",
+        "socket": null,
+        "carriedBy": null,
+        "stowed": null,
+        "vx": 0,
+        "vy": 0,
+        "vz": 0,
+        "thrownBy": null,
+        "thrownAt": -10,
+        "resting": true
+      }
+    ]
+  },
+  "15-dome-mic-check": {
+    "puzzle": {
+      "solved": true,
+      "solvedAt": 34.000000000000206,
+      "rewardItemId": "cp:15-dome-mic-check:i1"
+    },
+    "items": [
+      {
+        "id": "cp:15-dome-mic-check:i1",
+        "kind": "gourd",
+        "color": "#d92b2b",
+        "x": -170.37025825809425,
+        "y": 13.478593136808474,
+        "z": -117.68149505935236,
+        "yaw": -0.36771628638810344,
+        "owner": "15-dome-mic-check",
+        "rewardOf": "15-dome-mic-check",
+        "socket": null,
+        "carriedBy": null,
+        "stowed": null,
+        "vx": 0,
+        "vy": 0,
+        "vz": 0,
+        "thrownBy": null,
+        "thrownAt": -10,
+        "resting": true
+      }
+    ]
+  },
+  "16-singing-booths": {
+    "puzzle": {
+      "solved": true,
+      "solvedAt": 25.550000000000228,
+      "rewardItemId": "cp:16-singing-booths:i9"
+    },
+    "items": [
+      {
+        "id": "cp:16-singing-booths:i9",
+        "kind": "gourd",
+        "color": "#d92b2b",
+        "x": 14.498283772607055,
+        "y": 16.019018834528577,
+        "z": -218.8700175385136,
+        "yaw": -2.1736684593818985,
+        "owner": "16-singing-booths",
+        "rewardOf": "16-singing-booths",
+        "socket": null,
+        "carriedBy": null,
+        "stowed": null,
+        "vx": 0,
+        "vy": 0,
+        "vz": 0,
+        "thrownBy": null,
+        "thrownAt": -10,
+        "resting": true
+      }
+    ]
+  },
+  "17-golden-head-course": {
+    "puzzle": {
+      "solved": true,
+      "solvedAt": 36.45000000000007,
+      "rewardItemId": "cp:17-golden-head-course:i2"
+    },
+    "items": [
+      {
+        "id": "cp:17-golden-head-course:i2",
+        "kind": "gourd",
+        "color": "#d92b2b",
+        "x": 45.86344210007482,
+        "y": 18.401441815690582,
+        "z": -52.516418009389554,
+        "yaw": 2.8977452265862538,
+        "owner": "17-golden-head-course",
+        "rewardOf": "17-golden-head-course",
+        "socket": null,
+        "carriedBy": null,
+        "stowed": null,
+        "vx": 0,
+        "vy": 0,
+        "vz": 0,
+        "thrownBy": null,
+        "thrownAt": -10,
+        "resting": true
+      }
+    ]
+  },
+  "18-turnstile-house": {
+    "puzzle": {
+      "solved": true,
+      "solvedAt": 14.050000000000065,
+      "rewardItemId": "cp:18-turnstile-house:i10"
+    },
+    "items": [
+      {
+        "id": "cp:18-turnstile-house:i10",
+        "kind": "gourd",
+        "color": "#d92b2b",
+        "x": -54.10249822758416,
+        "y": 11.56544479906045,
+        "z": -77.46154938096156,
+        "yaw": -0.9427118912100567,
+        "owner": "18-turnstile-house",
+        "rewardOf": "18-turnstile-house",
+        "socket": null,
+        "carriedBy": null,
+        "stowed": null,
+        "vx": 0,
+        "vy": 0,
+        "vz": 0,
+        "thrownBy": null,
+        "thrownAt": -10,
+        "resting": true
+      }
+    ]
+  },
+  "19-one-way-mirror": {
+    "puzzle": {
+      "solved": true,
+      "solvedAt": 46.79999999999948,
+      "rewardItemId": "cp:19-one-way-mirror:i10"
+    },
+    "items": [
+      {
+        "id": "cp:19-one-way-mirror:i10",
+        "kind": "gourd",
+        "color": "#d92b2b",
+        "x": 95.91447222932942,
+        "y": 19.44119559485069,
+        "z": -111.81525124277219,
+        "yaw": -1.747260728207533,
+        "owner": "19-one-way-mirror",
+        "rewardOf": "19-one-way-mirror",
+        "socket": null,
+        "carriedBy": null,
+        "stowed": null,
+        "vx": 0,
+        "vy": 0,
+        "vz": 0,
+        "thrownBy": null,
+        "thrownAt": -10,
+        "resting": true
+      }
+    ]
+  },
+  "20-heavy-ball-relay": {
+    "puzzle": {
+      "solved": true,
+      "solvedAt": 11.450000000000028,
+      "rewardItemId": "cp:20-heavy-ball-relay:i2"
+    },
+    "items": [
+      {
+        "id": "cp:20-heavy-ball-relay:i2",
+        "kind": "gourd",
+        "color": "#d92b2b",
+        "x": 88.61032401607743,
+        "y": 24.040644023034893,
+        "z": -172.05480909944538,
+        "yaw": 0.6497784628335321,
+        "owner": "20-heavy-ball-relay",
+        "rewardOf": "20-heavy-ball-relay",
+        "socket": null,
+        "carriedBy": null,
+        "stowed": null,
+        "vx": 0,
+        "vy": 0,
+        "vz": 0,
+        "thrownBy": null,
+        "thrownAt": -10,
+        "resting": true
+      }
+    ]
+  },
+  "hub": {
+    "puzzle": {
+      "solved": true,
+      "solvedAt": 89.09999999999708,
+      "rewardItemId": null,
+      "state": {
+        "pots": [
+          "cp:01-blue-pegboard:i10",
+          "cp:02-green-stilted-switches:i1",
+          "cp:03-yellow-crane-stack:i1",
+          "cp:04-cave-telescope-box:i1"
+        ],
+        "chain": {
+          "stage": 5
+        },
+        "blankIssued": true,
+        "unlocked": true
+      }
+    },
+    "items": [
+      {
+        "id": "cp:01-blue-pegboard:i10",
+        "kind": "gourd",
+        "color": "#2ea836",
+        "x": 3.394112549695428,
+        "y": 14.560980278665063,
+        "z": 101.39411254969542,
+        "yaw": 0,
+        "owner": "01-blue-pegboard",
+        "rewardOf": "01-blue-pegboard",
+        "socket": "hub:pot:0",
+        "carriedBy": null,
+        "stowed": null,
+        "vx": 0,
+        "vy": 0,
+        "vz": 0,
+        "thrownBy": null,
+        "thrownAt": -10,
+        "resting": true
+      },
+      {
+        "id": "cp:02-green-stilted-switches:i1",
+        "kind": "gourd",
+        "color": "#2ea836",
+        "x": -3.3941125496954276,
+        "y": 14.560980278665063,
+        "z": 101.39411254969542,
+        "yaw": 0,
+        "owner": "02-green-stilted-switches",
+        "rewardOf": "02-green-stilted-switches",
+        "socket": "hub:pot:1",
+        "carriedBy": null,
+        "stowed": null,
+        "vx": 0,
+        "vy": 0,
+        "vz": 0,
+        "thrownBy": null,
+        "thrownAt": -10,
+        "resting": true
+      },
+      {
+        "id": "cp:03-yellow-crane-stack:i1",
+        "kind": "gourd",
+        "color": "#2ea836",
+        "x": -3.394112549695429,
+        "y": 14.560980278665063,
+        "z": 94.60588745030458,
+        "yaw": 0,
+        "owner": "03-yellow-crane-stack",
+        "rewardOf": "03-yellow-crane-stack",
+        "socket": "hub:pot:2",
+        "carriedBy": null,
+        "stowed": null,
+        "vx": 0,
+        "vy": 0,
+        "vz": 0,
+        "thrownBy": null,
+        "thrownAt": -10,
+        "resting": true
+      },
+      {
+        "id": "cp:04-cave-telescope-box:i1",
+        "kind": "gourd",
+        "color": "#2ea836",
+        "x": 3.394112549695427,
+        "y": 14.560980278665063,
+        "z": 94.60588745030456,
+        "yaw": 0,
+        "owner": "04-cave-telescope-box",
+        "rewardOf": "04-cave-telescope-box",
+        "socket": "hub:pot:3",
+        "carriedBy": null,
+        "stowed": null,
+        "vx": 0,
+        "vy": 0,
+        "vz": 0,
+        "thrownBy": null,
+        "thrownAt": -10,
+        "resting": true
+      }
+    ]
+  },
+  "red-tower": {
+    "puzzle": {
+      "solved": true,
+      "solvedAt": 593.3500000000081,
+      "rewardItemId": null,
+      "state": {
+        "pots": [
+          "cp:05-gourd-hoop-dunk:i7",
+          "cp:06-checkerboard-button-room:i1",
+          "cp:07-yellow-maze-handoff:i2",
+          "cp:08-train-cannon-catch:i2",
+          "cp:09-mountain-pose-telescopes:i6"
+        ],
+        "chain": {
+          "stage": 5
+        },
+        "blankIssued": true,
+        "power": 1,
+        "powered": true,
+        "mapUnlocked": true
+      }
+    },
+    "items": [
+      {
+        "id": "cp:05-gourd-hoop-dunk:i7",
+        "kind": "gourd",
+        "color": "#d92b2b",
+        "x": 3.3065463576978537e-16,
+        "y": 50.70316531246454,
+        "z": -106.6,
+        "yaw": 0,
+        "owner": "05-gourd-hoop-dunk",
+        "rewardOf": "05-gourd-hoop-dunk",
+        "socket": "tower:pot:0",
+        "carriedBy": null,
+        "stowed": null,
+        "vx": 0,
+        "vy": 0,
+        "vz": 0,
+        "thrownBy": null,
+        "thrownAt": -10,
+        "resting": true
+      },
+      {
+        "id": "cp:06-checkerboard-button-room:i1",
+        "kind": "gourd",
+        "color": "#d92b2b",
+        "x": -5.135705187993829,
+        "y": 50.70316531246454,
+        "z": -110.33130823037529,
+        "yaw": 0,
+        "owner": "06-checkerboard-button-room",
+        "rewardOf": "06-checkerboard-button-room",
+        "socket": "tower:pot:1",
+        "carriedBy": null,
+        "stowed": null,
+        "vx": 0,
+        "vy": 0,
+        "vz": 0,
+        "thrownBy": null,
+        "thrownAt": -10,
+        "resting": true
+      },
+      {
+        "id": "cp:07-yellow-maze-handoff:i2",
+        "kind": "gourd",
+        "color": "#d92b2b",
+        "x": -3.1740403623793556,
+        "y": 50.70316531246454,
+        "z": -116.36869176962472,
+        "yaw": 0,
+        "owner": "07-yellow-maze-handoff",
+        "rewardOf": "07-yellow-maze-handoff",
+        "socket": "tower:pot:2",
+        "carriedBy": null,
+        "stowed": null,
+        "vx": 0,
+        "vy": 0,
+        "vz": 0,
+        "thrownBy": null,
+        "thrownAt": -10,
+        "resting": true
+      },
+      {
+        "id": "cp:08-train-cannon-catch:i2",
+        "kind": "gourd",
+        "color": "#d92b2b",
+        "x": 3.174040362379354,
+        "y": 50.70316531246454,
+        "z": -116.36869176962472,
+        "yaw": 0,
+        "owner": "08-train-cannon-catch",
+        "rewardOf": "08-train-cannon-catch",
+        "socket": "tower:pot:3",
+        "carriedBy": null,
+        "stowed": null,
+        "vx": 0,
+        "vy": 0,
+        "vz": 0,
+        "thrownBy": null,
+        "thrownAt": -10,
+        "resting": true
+      },
+      {
+        "id": "cp:09-mountain-pose-telescopes:i6",
+        "kind": "gourd",
+        "color": "#d92b2b",
+        "x": 5.13570518799383,
+        "y": 50.70316531246454,
+        "z": -110.33130823037529,
+        "yaw": 0,
+        "owner": "09-mountain-pose-telescopes",
+        "rewardOf": "09-mountain-pose-telescopes",
+        "socket": "tower:pot:4",
+        "carriedBy": null,
+        "stowed": null,
+        "vx": 0,
+        "vy": 0,
+        "vz": 0,
+        "thrownBy": null,
+        "thrownAt": -10,
+        "resting": true
+      }
+    ]
+  }
+}
