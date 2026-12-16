@@ -53,4 +53,4 @@ Read the [full guide](HOSTING.md) for setup, updates, troubleshooting, local hos
 
 **[More of my work](https://baffico.me/projects/)** · [Walk through my arcade](https://coin.baffico.me/) · [Game source and Docker hosting](https://github.com/justinbaffico-svg/big-walk-archipelago)
 
-Big Walking is an unofficial, non-commercial fan project inspired by House House’s *Big Walk*. It is independent of House House. This repository is provided for personal, non-commercial game hosting with friends. It contains the browser client, shared simulation, Cloudflare server, optional local Node server and tests. It includes no private saves or hosting credentials.
+Big Walking is an unofficial, non-commercial fan project inspired by House House’s *Big Walk*. It is not affiliated with House House. Free for personal, non-commercial use, such as hosting a game for your friends, under the [PolyForm Noncommercial License 1.0.0](LICENSE.md); see the [fan project notice](NOTICE.md). It contains the browser client, shared simulation, Cloudflare server, optional local Node server and tests. It includes no private saves or hosting credentials.
