@@ -1,8 +1,11 @@
-# Big Walking · Host a crew on Cloudflare
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/github/big-walking-server-dark.svg">
+  <img src="docs/github/big-walking-server-light.svg" alt="Big Walking · Host a crew on Cloudflare" width="100%">
+</picture>
 
 A four-player browser game by **[Justin Baffico](https://baffico.me/)**
 
-[Explore solo](https://bigwalk.baffico.me/) · [Project story](https://baffico.me/projects/big-walk/) · [Game design](https://github.com/justinbaffico-svg/big-walk-archipelago#try-one-of-the-puzzles) · [Hosting guide](HOSTING.md)
+[Explore solo](https://bigwalk.baffico.me/) &ensp;·&ensp; [Project story](https://baffico.me/projects/big-walk/) &ensp;·&ensp; [Game design](https://github.com/justinbaffico-svg/big-walk-archipelago#try-one-of-the-puzzles) &ensp;·&ensp; [Hosting guide](HOSTING.md)
 
 [![Three colorful walkers greet you at the radio rack on the starting shore](docs/screenshots/shore-crew.jpg)](https://bigwalk.baffico.me/)
 
